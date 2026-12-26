@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use Pojing / 破境, please cite it as below."
+title: "破境 · Pojing"
+version: 0.1.1
+date-released: 2026-12-26
+authors:
+  - family-names: "Kou"
+    given-names: "ZiQiang"
+    name: "KouZiQiang"
+    email: "lyxiaokou@126.com"
+repository-code: "https://github.com/Yi-MaoAi/pojing"
+url: "https://github.com/Yi-MaoAi/pojing"
+license: "LicenseRef-Pojing-Community-1.0"
+keywords:
+  - sun-tzu
+  - strategy
+  - decision-making
+  - workbuddy
+  - skill

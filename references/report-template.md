@@ -29,3 +29,5 @@
 
 ---
 这条建议对你有用吗？1–5 分，或直接说哪一步卡住了，我换个角度再推演。
+
+> © 2026 KouZiQiang · Pojing Community License v1.0 · 非商用免费，商用需书面授权 <lyxiaokou@126.com>
