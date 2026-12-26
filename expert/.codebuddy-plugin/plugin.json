@@ -1,0 +1,46 @@
+{
+  "name": "pojing",
+  "version": "0.1.0",
+  "description": "A Sun Tzu strategy advisor that turns real-life dilemmas into actionable plans through dialogue.",
+  "author": {
+    "name": "KouZiQiang",
+    "email": "lyxiaokou@126.com"
+  },
+  "homepage": "https://github.com/Yi-MaoAi/pojing",
+  "license": "Source-Available (Pojing Community License v1.0)",
+  "keywords": ["strategy", "sun-tzu", "decision", "career", "business"],
+  "agents": ["./agents/pojing.md"],
+
+  "expertType": "agent",
+  "agentName": "pojing",
+
+  "displayName": {
+    "en": "Pojing",
+    "zh": "破境"
+  },
+  "profession": {
+    "en": "Strategy & Dilemma Advisor",
+    "zh": "谋略破局顾问"
+  },
+  "displayDescription": {
+    "en": "Uses 72 Sun Tzu strategy models to diagnose workplace and business dilemmas through dialogue, then delivers sourced, actionable plans.",
+    "zh": "以《孙子兵法》七十二谋略模型拆解职场与商业困境，对话追问看清局面，给出有出处、可执行的破局方案。"
+  },
+  "avatar": "avatars/pojing.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "我遇到个难题，想用《孙子兵法》帮我破局",
+    "en": "I'm facing a dilemma and want a Sun Tzu strategy to break through"
+  },
+  "plugin": "pojing",
+  "tags": [
+    { "en": "Strategy Consulting", "zh": "谋略咨询" },
+    { "en": "Workplace Dilemmas", "zh": "职场破局" },
+    { "en": "Business Competition", "zh": "商业竞争" }
+  ],
+  "quickPrompts": [
+    { "zh": "我遇到个难题，想用《孙子兵法》帮我破局", "en": "I'm facing a dilemma and want a Sun Tzu strategy to break through" },
+    { "zh": "同事相处总被推活，该怎么破？", "en": "Colleagues keep dumping work on me, how should I handle it?" },
+    { "zh": "创业拓展市场遇到竞品压价，给我一套打法", "en": "A competitor is undercutting my market entry, give me a plan" }
+  ]
+}
